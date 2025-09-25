@@ -1,0 +1,87 @@
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="www.appdepsol.com" resolutions="1x" timestamp="1750445560419">
+  <folder name="css">
+    <file name="site_global.css" crc="444006867"/>
+    <file name="experience.css" crc="3876515735" ref="experience"/>
+    <file name="nomq_experience.css" crc="257040743" ref="experience"/>
+    <file name="index.css" crc="533662453" ref="index"/>
+    <file name="nomq_index.css" crc="30403505" ref="index"/>
+    <file name="projects.css" crc="3811587136" ref="projects"/>
+    <file name="nomq_projects.css" crc="4097793827" ref="projects"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="experience:index:projects"/>
+    <file name="museutils.js" crc="3939489907" ref="experience:index:projects"/>
+    <file name="whatinput.js" crc="86476730" ref="experience:index:projects"/>
+    <file name="museconfig.js" crc="3936894949" ref="experience:index:projects"/>
+    <file name="jquery.musemenu.js" crc="4139692962" ref="experience:index:projects"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="85124417" ref="experience:index:projects"/>
+    <file name="jquery.watch.js" crc="522499760" ref="experience:index:projects"/>
+    <file name="webpro.js" crc="3856315280" ref="experience:index:projects"/>
+    <file name="musewpslideshow.js" crc="244150766" ref="experience:index:projects"/>
+    <file name="jquery.museoverlay.js" crc="3877667098" ref="experience:index:projects"/>
+    <file name="touchswipe.js" crc="3888935200" ref="experience:index:projects"/>
+    <file name="html5shiv.js" crc="4241844378" ref="experience:index:projects"/>
+    <file name="jquery.museresponsive.js" crc="95814420" ref="experience:index:projects"/>
+    <file name="require.js" crc="4177726516" ref="experience:index:projects"/>
+  </folder>
+  <folder name="images">
+    <file name="facebook 2.png" crc="343557284" seo="true" ref="experience:index:projects">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="projects" alt=""/>
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="twitter 2.png" crc="129008862" seo="true" ref="experience:index:projects">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="projects" alt=""/>
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="paper_airplane_icon-48.png" crc="259757740" seo="true" ref="experience:index:projects">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="projects" alt=""/>
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="youtube 2.png" crc="144231305" seo="true" ref="experience:index:projects">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="projects" alt=""/>
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="background.jpg" crc="161543655" ref="experience:index:projects">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="experience" alt=""/>
+      <caption webpage="projects" alt=""/>
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="blank.gif" crc="4208392903" ref="experience:index:projects"/>
+    <file name="gabby.png" crc="4128933144" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="name-logo-2.png" crc="142502070" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="devops-lifecycle-20243.png" crc="77804962" seo="true" ref="projects">
+      <caption webpage="projects" alt=""/>
+    </file>
+    <file name="devops-lifecycle-20243633x418.png" crc="12671806" seo="true" ref="projects">
+      <caption webpage="projects" alt=""/>
+    </file>
+  </folder>
+  <file name="experience.html" crc="4145789550" seo="true" mt="1750444294277" redirect="true"/>
+  <file name="index.html" crc="3873768166" seo="true" mt="1750444294282" redirect="true"/>
+  <file name="projects.html" crc="3804205165" seo="true" mt="1750445435959" redirect="true"/>
+</manifest>
